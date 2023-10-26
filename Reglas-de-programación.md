@@ -29,4 +29,4 @@
 
   * **Actualizar:** se utiliza cuando se está realizando cambios que no entran directamente en las categorías de corregir, implementar o eliminar, pero aún así están modificando el código existente de alguna manera. Pueden ser actualizaciones de dependencias, mejoras de rendimiento, cambios de diseño, entre otros. Ejemplo `Actualizar bibliotecas de terceros para solucionar vulnerabilidades`
 
-* No se pueden usar signos de puntuación, como lo son las tildes (´), puntos (.) o comas (,).
+* No se pueden usar signos de puntuación, cómo lo son las tildes (´), puntos (.) o comas (,).
